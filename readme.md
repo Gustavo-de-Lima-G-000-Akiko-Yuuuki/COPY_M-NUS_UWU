@@ -1,5 +1,8 @@
 # Projeto Manus AI: Visão Geral e Configuração Local
 
+Meu prompt manus para conseguir os arquivos que a manus forneceu:
+https://manus.im/share/h84ADEPtfmicSU6guMI8NR?replay=1
+
 Este repositório serve como um guia abrangente para entender e configurar o ambiente do Manus AI em sua máquina local. Ele detalha os componentes essenciais do sistema, suas funcionalidades e fornece instruções passo a passo para a configuração, permitindo que desenvolvedores e entusiastas explorem e interajam com a plataforma Manus AI.
 
 ## O que é Manus AI?
